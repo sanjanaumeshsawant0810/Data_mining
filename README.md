@@ -11,6 +11,7 @@ coefficient vector aligns with that component, and p, the number of predictors i
 compare the performance of PCR with Ridge and Lasso.
 
 Conclusion
+
 We were able to replicate the main point of the paper: although the true β is only aligned with the
 first principal direction, we needed to use more principal components in our regression to minimize
 the estimation error. In addition, we looked at what happens when we vary τ1, λ, and p. We also
